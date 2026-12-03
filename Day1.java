@@ -22,6 +22,7 @@ public class Day1 {
           }
           
         }
+        scanner.close();
       }
     catch (FileNotFoundException e){
       System.out.println("Error has occured");

@@ -29,6 +29,7 @@ public class Day2 {
         String data = "";
         try (Scanner scanner = new Scanner(file)) {
             data += scanner.nextLine();
+            scanner.close();
         }
         catch (FileNotFoundException e) {
             System.out.println("File not found");
